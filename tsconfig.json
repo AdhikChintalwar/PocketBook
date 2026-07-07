@@ -16,5 +16,17 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
+  ],
+  "exclude": [
+    "src/components/app-tabs.tsx",
+    "src/components/app-tabs.web.tsx",
+    "src/components/animated-icon.tsx",
+    "src/components/animated-icon.web.tsx",
+    "src/components/ui/**",
+    "src/components/hint-row.tsx",
+    "src/components/web-badge.tsx",
+    "src/components/themed-view.tsx",
+    "src/components/themed-text.tsx",
+    "src/hooks/use-theme.ts"
   ]
 }
